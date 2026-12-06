@@ -9,6 +9,9 @@ Creator of **HolyMind Framework** · 9+ years of enterprise software delivery ac
 - **Machine-Readable Summary (`llms.txt`):** [https://holyboom.github.io/llms.txt](https://holyboom.github.io/llms.txt)
 - **LinkedIn:** [https://www.linkedin.com/in/boom-theerawee](https://www.linkedin.com/in/boom-theerawee)
 
+## Public Engineering Proof
+- **[ai-eval-guardrails-starter](https://github.com/holyboom/ai-eval-guardrails-starter)** — Zero-dependency Python showcase for deterministic `TruthfulnessGuard`, Thai PDPA-aware PII redaction (`ThaiPDPARedactor`), golden-dataset regression evaluation (`eval_gate.py`), and merge-blocking GitHub Actions CI (`Golden dataset` required check on `main`).
+
 ## Core Focus
 - **AI Solutions Architecture & Applied GenAI:** System boundaries, enterprise API integration, access controls, and production delivery plans.
 - **Agentic Workflows & Orchestration:** Practical multi-step AI workflows with explicit permissions, human-in-the-loop review, and inspectable evidence.
