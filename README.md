@@ -10,6 +10,7 @@ Creator of **HolyMind Framework** · 9+ years of enterprise software delivery ac
 - **LinkedIn:** [https://www.linkedin.com/in/boom-theerawee](https://www.linkedin.com/in/boom-theerawee)
 
 ## Public Engineering Proof
+- **[J.A.R.V.I.S. Smart Living](https://jarvis-penthouse.holyboom18.workers.dev/)** — Edge-rendered 4K hospitality showcase and private Command Center OS built on Cloudflare Workers, D1, KV, WebAuthn Passkeys (ES256), and structured AEO/GEO (`llms.txt`, JSON-LD) at $0/mo Free Tier.
 - **[ai-eval-guardrails-starter](https://github.com/holyboom/ai-eval-guardrails-starter)** — Zero-dependency Python showcase for deterministic `TruthfulnessGuard`, Thai PDPA-aware PII redaction (`ThaiPDPARedactor`), golden-dataset regression evaluation (`eval_gate.py`), and merge-blocking GitHub Actions CI (`Golden dataset` required check on `main`).
 
 ## Core Focus
