@@ -7,6 +7,10 @@ Creator of **HolyMind Framework** · 9+ years of enterprise software delivery ac
 - **Professional Profile (EN):** [https://holyboom.github.io/profile/](https://holyboom.github.io/profile/)
 - **โปรไฟล์ภาษาไทย (TH):** [https://holyboom.github.io/th/profile/](https://holyboom.github.io/th/profile/)
 - **Machine-Readable Summary (`llms.txt`):** [https://holyboom.github.io/llms.txt](https://holyboom.github.io/llms.txt)
+- **Full Technical Architecture & AI Grounding Corpus (`llms-full.txt`):** [https://holyboom.github.io/llms-full.txt](https://holyboom.github.io/llms-full.txt)
+- **HolyMind Case Study (EN):** [https://holyboom.github.io/work/holymind-portfolio/](https://holyboom.github.io/work/holymind-portfolio/)
+- **กรณีศึกษา HolyMind (TH):** [https://holyboom.github.io/th/work/holymind-portfolio/](https://holyboom.github.io/th/work/holymind-portfolio/)
+- **Audio Credits & Attribution:** [https://holyboom.github.io/audio-credits.html](https://holyboom.github.io/audio-credits.html)
 - **LinkedIn:** [https://www.linkedin.com/in/boom-theerawee](https://www.linkedin.com/in/boom-theerawee)
 
 ## Public Engineering Proof
