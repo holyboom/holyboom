@@ -1,6 +1,8 @@
 # Theerawee Rangram (Boom · ธีรวีร์ รางแรม)
 
-**AI Engineer & AI Solutions Architect** · Bangkok, Thailand  
+**AI Solutions Architect & AI Experience Engineer · AI Engineer** · Bangkok, Thailand  
+> *"I make complex AI systems feel simple to use and easier for enterprises to trust."*  
+
 Creator of **HolyMind Framework** · 9+ years of enterprise software delivery across banking, insurance, fintech, and e-commerce (applied AI engineering began at ttb in 2024).
 
 ## Canonical Engineering Specifications, Scorecards & Portfolio Routes (`holyboom.github.io` — All 16 Routes)
