@@ -1,9 +1,12 @@
-# Theerawee Rangram (Boom · ธีรวีร์ รางแรม)
+# Theerawee Rangram (Boom · ธีรวีร์ รางแรม) | Holyboom
 
-**AI Solutions Architect & AI Experience Engineer · AI Engineer** · Bangkok, Thailand  
-> *"I make complex AI systems feel simple to use and easier for enterprises to trust."*  
+**AI Solutions Architect & AI Experience Engineer · AI Engineer** · Bangkok, Thailand · [**Holyboom**](https://holyboom.github.io/)
 
-Creator of **HolyMind Framework** · 9+ years of enterprise software delivery across banking, insurance, fintech, and e-commerce (applied AI engineering began at ttb in 2024).
+Theerawee Rangram (Boom / ธีรวีร์ รางแรม) is an AI Solutions Architect and AI Experience Engineer in Bangkok, Thailand, and creator of the HolyMind Framework. He has 9+ years of enterprise software delivery across banking, insurance, fintech and e-commerce, including ttb spark, Accenture and Allianz Technology. His focus is inspectable generative AI workflows, deterministic LLM evaluation, Thai PDPA PII redaction and PostgreSQL row-level access controls. Applied AI engineering began at ttb in 2024. [English profile](https://holyboom.github.io/profile/) · [Engineering specifications](https://holyboom.github.io/work/).
+
+ธีรวีร์ รางแรม (Theerawee Rangram / บูม) เป็น AI Solutions Architect และ AI Experience Engineer ในกรุงเทพมหานคร ผู้สร้าง HolyMind Framework มีประสบการณ์ด้านวิศวกรรมซอฟต์แวร์องค์กรกว่า 9 ปี ครอบคลุมธนาคาร ประกันภัย ฟินเทค และอีคอมเมิร์ซ โดยเน้นการออกแบบระบบ GenAI ที่ตรวจสอบได้ การประเมิน LLM การคัดกรองข้อมูลส่วนบุคคลตาม PDPA ไทย และ PostgreSQL RLS [โปรไฟล์ภาษาไทย](https://holyboom.github.io/th/profile/) · [สารบัญสเปกสถาปัตยกรรม](https://holyboom.github.io/th/work/)
+
+> *"I make complex AI systems feel simple to use and easier for enterprises to trust."*
 
 ## Canonical Engineering Specifications, Scorecards & Portfolio Routes (`holyboom.github.io` — All 16 Routes)
 - **Interactive HolyMind Portfolio & Workbench:** [https://holyboom.github.io/](https://holyboom.github.io/)
